@@ -18,7 +18,9 @@ body {
     background: #0f766e;
     color: #fff;
 }
-.logo { margin: 0; font-size: 1.3rem; }
+.logo { 
+    margin: 0; 
+    font-size: 1.3rem; }
 .header nav a {
     margin-left: 16px;
     color: #d1fae5;
@@ -39,3 +41,29 @@ main { flex: 1; padding: 24px; }
     font-size: .9rem;
 }
 .footer p { margin: 0; }
+
+/* form obat */
+body { 
+    font-family: Arial, sans-serif; 
+    margin: 40px; }
+.form_obat { 
+    color: #0f766e; 
+}
+label { 
+    display: block; 
+    margin-top: 12px; 
+    font-weight: bold; 
+}
+label.pilihan { 
+    display: inline; 
+    font-weight: normal; 
+    margin-right: 16px; 
+}
+input[type="text"], select, textarea { 
+    width: 320px; 
+    padding: 6px; 
+}
+button { 
+    margin-top: 16px; 
+    padding: 8px 20px; 
+        }
