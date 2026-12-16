@@ -1,0 +1,41 @@
+
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background: #f2f5f4;
+}
+ 
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+    background: #0f766e;
+    color: #fff;
+}
+.logo { margin: 0; font-size: 1.3rem; }
+.header nav a {
+    margin-left: 16px;
+    color: #d1fae5;
+    text-decoration: none;
+}
+.header nav a:hover,
+.header nav a.aktif { color: #fff; font-weight: bold; }
+ 
+/* Isi */
+main { flex: 1; padding: 24px; }
+ 
+/* Footer */
+.footer {
+    padding: 16px;
+    background: #134e4a;
+    color: #fff;
+    text-align: center;
+    font-size: .9rem;
+}
+.footer p { margin: 0; }
