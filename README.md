@@ -1,48 +1,45 @@
 Sistem Penjualan Obat Apotek
 
-Deskripsi
-Sistem Penjualan Obat Apotek merupakan website yang dibuat untuk membantu proses pengelolaan data obat dan penjualan obat di apotek. Sistem ini dikembangkan menggunakan PHP, MySQL, HTML, CSS, dan JavaScript.
+1. Identitas Anggota Kelompok
+- Faathimah Annaafi'ah    250202011
+- Gendhis Yuwita Sari     250202014
+- Yulia Arzaki Ahmad      250202032
 
-Fitur
-- Login Admin – Admin dapat masuk ke sistem menggunakan akun yang telah terdaftar.
-- Pembuatan Akun Admin – Membuat akun admin untuk mengakses sistem.
-- Data Obat – Menampilkan dan mengelola data obat.
-- Tambah Obat – Menambahkan data obat baru.
-- Edit Obat – Mengubah informasi obat.
-- Hapus Obat – Menghapus data obat.
-- Transaksi Penjualan – Melakukan transaksi penjualan obat.
-- Detail Transaksi – Menampilkan rincian obat yang dibeli.
-- Riwayat Transaksi – Melihat daftar transaksi yang telah dilakukan.
-- Logout – Keluar dari sistem.
+2. Deskripsi Aplikasi
+Sistem Penjualan Obat Apotek merupakan website yang dibuat untuk mengelola data obat dan penjualan obat di apotek. Melalui website ini, admin dapat mengelola data obat, melakukan transaksi penjualan, melihat detail transaksi, dan memeriksa riwayat penjualan.
+Aplikasi ini dikembangkan menggunakan PHP, MySQL, HTML, CSS, dan JavaScript.
 
-Struktur Folder
-```text
-Sistem-Penjualan-Obat/
-│
-├── css/
-├── js/
-├── auth.php
-├── buat_admin.php
-├── data_obat.php
-├── detail_transaksi.php
-├── edit_obat.php
-├── form_obat.php
-├── hapus_obat.php
-├── index.php
-├── koneksi.php
-├── login.php
-├── logout.php
-├── proses_login.php
-├── proses_obat.php
-├── proses_transaksi.php
-├── proses_update.php
-├── riwayat.php
-├── transaksi.php
-├── style.css
-└── README.md
-```
+3. Daftar Fitur
+1. Login Admin
+2. Pembuatan Akun Admin
+3. Data Obat  
+4. Tambah Obat  
+5. Edit Obat
+6. Hapus Obat 
+7. Transaksi Penjualan  
+8. Detail Transaksi 
+9. Riwayat Transaksi  
+10. Logout
 
-Anggota Kelompok 8
-1. FAATHIMAH ANNAAFI'AH   250202011
-2. GENDHIS YUWITA SARI    250202014
-3. YULIA ARZAKI AHMAD     250202032
+4. Pembagian Tugas
+
+5. Cara Instalasi
+Berikut langkah-langkah untuk menjalankan aplikasi:
+1. Clone repository dari GitHub:
+   ```bash
+   git clone https://github.com/USERNAME/NAMA-REPOSITORY.git
+   ```
+2. Pindahkan folder project ke dalam folder `htdocs` pada XAMPP.
+3. Buka XAMPP Control Panel, kemudian aktifkan Apache dan MySQL.
+4. Buka phpMyAdmin melalui browser:
+   ```text
+   http://localhost/phpmyadmin
+   ```
+5. Buat database baru sesuai dengan nama database yang digunakan pada file `koneksi.php`.
+6. Impor file database SQL apabila sudah tersedia.
+7. Periksa konfigurasi koneksi database pada file `koneksi.php`, sesuaikan nama database, username, dan password MySQL.
+8. Buka aplikasi melalui browser:
+   ```text
+   http://localhost/NAMA-FOLDER/
+   ```
+9. Login menggunakan akun admin yang sudah dibuat.
