@@ -12,6 +12,19 @@ $data = mysqli_query($koneksi, $sql);
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+<!-- Header -->
+<header class="header">
+    <h1 class="logo">Apotek Sehat</h1>
+    <nav>
+        <a href="index.php" class="aktif">Beranda</a>
+        <a href="data_obat.php">Obat</a>
+        <a href="riwayat.php">Riwayat Transaksi</a>
+        <a href="logout.php">Logout</a>
+    </nav>
+</header>
+
+<main>
     <h1>Transaksi Penjualan Apotek</h1>
     <form action='proses_transaksi.php' method='post'>
         <table>
@@ -22,5 +35,12 @@ $data = mysqli_query($koneksi, $sql);
                 <th>Total<th>
             </tr>
         </table>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>&copy; 2026 Apotek Sehat - Sistem Penjualan Obat</p>
+</footer>
+
 </body>
 </html>
