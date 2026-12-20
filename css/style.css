@@ -3,8 +3,8 @@
 } 
 
 body { 
-    margin: 0; /* Menghapus jarak putih di pinggir layar */
-    min-height: 100vh; /* Agar footer selalu dorong ke bawah layar */
+    margin: 0; 
+    min-height: 100vh; 
     display: flex; 
     flex-direction: column; 
     font-family: Arial, sans-serif; 
@@ -15,15 +15,15 @@ body {
 header { 
     display: flex; 
     justify-content: space-between; 
-    align-items: center; /* Agar logo & menu sejajar rapi secara vertikal */
-    padding: 16px 32px; /* Memberi ruang di dalam kotak hijau */
+    align-items: center; 
+    padding: 16px 32px; 
     background: #0f766e; 
     color: #fff; 
 } 
 
 .logo { 
     margin: 0; 
-    font-size: 18px; /* Sedikit diperbesar agar lebih terlihat seperti judul */
+    font-size: 18px; 
 } 
 
 .header nav {

@@ -1,7 +1,6 @@
 
 <?php
 require_once 'koneksi.php';
-require_once 'auth.php';
 ?>
 <!DOCTYPE html>
 <html lang="id">
@@ -10,6 +9,7 @@ require_once 'auth.php';
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Beranda - Apotek Sehat</title>
     <link rel="stylesheet" href="css/style.css">
+
 </head>
 <body>
  
