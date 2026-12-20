@@ -35,6 +35,8 @@ $data = mysqli_query($koneksi, $sql);
                 <th>Total<th>
             </tr>
         </table>
+        <button type="button" id="tambah-item">+ Tambah Item</button>
+        <button type="submit">Simpan Transaksi</button> 
 </main>
 
 <!-- Footer -->
