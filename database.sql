@@ -52,6 +52,8 @@ CREATE TABLE IF NOT EXISTS `transaksi` (
   `id_users` int NOT NULL,
   `tanggal` date NOT NULL,
   `total` int NOT NULL,
+  `bayar` int NOT NULL,
+  `kembalian` int NOT NULL,
   PRIMARY KEY (`id_transaksi`),
   KEY `id_users` (`id_users`),
   CONSTRAINT `transaksi_ibfk_1` FOREIGN KEY (`id_users`) REFERENCES `users` (`id_users`)
@@ -70,7 +72,7 @@ CREATE TABLE IF NOT EXISTS `users` (
   UNIQUE KEY `username` (`username`)
 ) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
--- Dumping data for table db_apotek.users: ~1 rows (approximately)
+-- Dumping data for table db_apotek.users: ~0 rows (approximately)
 INSERT INTO `users` (`id_users`, `username`, `password`, `nama_lengkap`, `created_at`) VALUES
 	(1, 'admin', 'admin123', 'admin', '2026-12-16 10:09:39');
 
