@@ -29,10 +29,26 @@ $data = mysqli_query($koneksi, $sql);
     <form action='proses_transaksi.php' method='post'>
         <table>
             <tr>
-                <th>ID Transaksi<th>
-                <th>ID User<th>
-                <th>Tanggal<th>
-                <th>Total<th>
+                <th>Obat</th>
+                <th>Harga</th>
+                <th>Stok</th>
+                <th>Jumlah</th>
+            </tr>
+            <tr>
+                <td>
+                    <select name="id_obat[]" required>
+                        <option value="">Pilih Obat</option>
+                        <?php
+                        while ($obat = mysqli_fetch_assoc($data)) {
+                        ?>
+                            <option value="<?php echo $obat['id_obat']; ?>">
+                                <?php echo $obat['nama_obat']; ?>
+                            </option>
+                        <?php
+                        }
+                        ?>
+                    </select>
+                </td>
             </tr>
         </table>
         <button type="button" id="tambah-item">+ Tambah Item</button>
