@@ -42,6 +42,7 @@ $data = mysqli_query($koneksi, $sql);
                         while ($obat = mysqli_fetch_assoc($data)) {
                         ?>
                             <option value="<?php echo $obat['id_obat']; ?>">
+                                <?php echo $obat['harga']; ?>
                                 <?php echo $obat['nama_obat']; ?>
                             </option>
                         <?php
@@ -49,8 +50,26 @@ $data = mysqli_query($koneksi, $sql);
                         ?>
                     </select>
                 </td>
+                <td>
+                    <input type="number" name="harga[]" readonly>
+                </td>
+                <td> 
+                    <input type="number" name="jumlah[]" min="1" value="1" required>
+                </td>
+                <td>
+                    Rp 0
+                </td>
             </tr>
         </table>
+        <label>Total</label>
+        <input type="number" name="total" readonly>
+        <br><br>
+        <label>Uang Bayar</label>
+        <input type="number" name="bayar" min="0" required>
+        <br><br>
+        <label>Kembalian</label>
+        <input type="number" name="kembalian" readonly>
+        <br><br>
         <button type="button" id="tambah-item">+ Tambah Item</button>
         <button type="submit">Simpan Transaksi</button> 
 </main>
