@@ -30,9 +30,8 @@ $data = mysqli_query($koneksi, $sql);
         <table>
             <tr>
                 <th>Obat</th>
-                <th>Harga</th>
-                <th>Stok</th>
                 <th>Jumlah</th>
+                <th>Subtotal</th>
             </tr>
             <tr>
                 <td>
@@ -43,6 +42,7 @@ $data = mysqli_query($koneksi, $sql);
                         ?>
                             <option value="<?php echo $obat['id_obat']; ?>">
                                 <?php echo $obat['harga']; ?>
+                                <?php echo $obat['stok']; ?>
                                 <?php echo $obat['nama_obat']; ?>
                             </option>
                         <?php
@@ -50,17 +50,18 @@ $data = mysqli_query($koneksi, $sql);
                         ?>
                     </select>
                 </td>
-                <td>
-                    <input type="number" name="harga[]" readonly>
-                </td>
                 <td> 
-                    <input type="number" name="jumlah[]" min="1" value="1" required>
+                    <input type="number" name="jumlah[]" class="jumlah" min="1" value="1" required>
+                </td>
+                <td class="subtotal">
+                    Rp 0
                 </td>
                 <td>
-                    Rp 0
+                    <button type="button" class="hapus-item">X</button>
                 </td>
             </tr>
         </table>
+        <button type="button" id="tambah-item">+ Tambah Item</button>
         <label>Total</label>
         <input type="number" name="total" readonly>
         <br><br>
@@ -70,7 +71,6 @@ $data = mysqli_query($koneksi, $sql);
         <label>Kembalian</label>
         <input type="number" name="kembalian" readonly>
         <br><br>
-        <button type="button" id="tambah-item">+ Tambah Item</button>
         <button type="submit">Simpan Transaksi</button> 
 </main>
 
