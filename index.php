@@ -12,27 +12,31 @@ require_once 'koneksi.php';
 
 </head>
 <body>
+    <header class="header">
+        <h1 class="logo">Apotek Sehat</h1>
+        <nav>
+            <a href="index.php" class="aktif">Beranda</a>
+            <a href="logout.php">Logout</a>
+        </nav>
+    </header>
  
-<!-- Header -->
-<header class="header">
-    <h1 class="logo">Apotek Sehat</h1>
-    <nav>
-        <a href="index.php" class="aktif">Beranda</a>
-        <a href="data_obat.php">Obat</a>
-        <a href="riwayat.php">Riwayat Transaksi</a>
-        <a href="logout.php">Logout</a>
-    </nav>
-</header>
+    <main>
+        <h2 id="sapaan">Selamat Datang, <?= htmlspecialchars($_SESSION['nama_lengkap'] ?? $_SESSION['nama'] ?? '') ?></h2>
+        <div class="konten">
+            <p>Selamat datang di Apotek Sehat, sistem penjualan obat yang memudahkan Anda dalam mengelola transaksi obat.</p>
+            <p>Silahkan pilih menu untuk mengakses fitur-fitur yang tersedia.</p>
+        </div>
+
+        <div class="menu">
+            <a href="obat.php" class="menu-item">Data Obat</a>
+            <a href="transaksi.php" class="menu-item">Transaksi Penjualan</a>
+            <a href="riwayat.php" class="menu-item">Riwayat Transaksi Penjualan</a>
+        </div>
+    </main>
  
-<!-- Isi -->
-<main>
-    <h2>Selamat Datang, <?= htmlspecialchars($_SESSION['nama_lengkap'] ?? $_SESSION['nama'] ?? '') ?></h2>
-</main>
- 
-<!-- Footer -->
-<footer class="footer">
-    <p>&copy; 2026 Apotek Sehat - Sistem Penjualan Obat</p>
-</footer>
+    <footer class="footer">
+        <p>&copy; 2026 Apotek Sehat - Sistem Penjualan Obat</p>
+    </footer>
  
 </body>
 </html>
