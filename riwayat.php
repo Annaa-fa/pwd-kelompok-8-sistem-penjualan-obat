@@ -44,7 +44,7 @@ function rupiah($angka) {
 </header>
 
 <!-- Isi -->
-<main>
+<main class="konten riwayat">
     <h2>Riwayat Transaksi</h2>
 
     <?php if (mysqli_num_rows($hasilTransaksi) === 0): ?>
@@ -61,7 +61,7 @@ function rupiah($angka) {
                     Petugas: <?= htmlspecialchars($t['nama_lengkap']) ?>
                 </p>
 
-                <table border="1" cellpadding="6" cellspacing="0" width="100%">
+                <table class="tabel-riwayat">
                     <thead>
                         <tr>
                             <th>No</th>
@@ -87,7 +87,7 @@ function rupiah($angka) {
                     </tbody>
                     <tfoot>
                         <tr>
-                            <th colspan="4" align="right">Total</th>
+                            <th colspan="4">Total</th>
                             <th><?= rupiah($t['total']) ?></th>
                         </tr>
                     </tfoot>

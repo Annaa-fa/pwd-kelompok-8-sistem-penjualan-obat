@@ -62,7 +62,7 @@ main {
 .konten {  
     margin: 0 auto; 
     font-size: 12px;
-    font-familiy: poppins;
+    font-family: poppins;
     font-weight: italic;
     color : #0f766e;
 }
@@ -132,4 +132,91 @@ input[type="text"], select, textarea {
 button { 
     margin-top: 16px; 
     padding: 8px 20px; 
+}
+
+/*============= riwayat.php =============== */
+.riwayat {
+    width: 100%;
+    max-width: 960px;
+    box-sizing: border-box;
+}
+
+.riwayat h2 {
+    color: #0f766e;
+    margin: 24px 0 12px;
+}
+
+.riwayat h2:first-child {
+    margin-top: 0;
+}
+
+.kartu-transaksi {
+    background: #ffffff;
+    border: 1px solid #99d5cf;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.kartu-transaksi h3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #0f766e;
+}
+
+.kartu-transaksi h3 a {
+    font-size: 12px;
+    font-weight: normal;
+    color: #0f766e;
+    text-decoration: none;
+    border: 1px solid #0f766e;
+    border-radius: 4px;
+    padding: 2px 8px;
+}
+
+.kartu-transaksi h3 a:hover {
+    background: #0f766e;
+    color: #ffffff;
+}
+
+.kartu-transaksi p {
+    margin-bottom: 8px;
+    color: #374151;
+}
+
+.tabel-riwayat {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.tabel-riwayat th,
+.tabel-riwayat td {
+    border: 1px solid #cbd5d1;
+    padding: 8px 10px;
+    text-align: left;
+}
+
+.tabel-riwayat td {
+    color: #1f2937;
+}
+
+.tabel-riwayat thead th {
+    background: #0f766e;
+    color: #ffffff;
+}
+
+.tabel-riwayat tbody tr:nth-child(even) {
+    background: #f0fdfa;
+}
+
+.tabel-riwayat tfoot th {
+    background: #ccfbf1;
+    color: #0f766e;
+    text-align: right;
 }
