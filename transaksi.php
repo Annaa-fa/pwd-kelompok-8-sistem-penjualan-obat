@@ -26,8 +26,8 @@ $data = mysqli_query($koneksi, $sql);
 
 <main>
     <h1>Transaksi Penjualan Apotek</h1>
-    <form action='proses_transaksi.php' method='post'>
-        <table>
+    <form action='proses_transaksi.php' method='post' class="form_transaksi">
+        <table class="tabel-transaksi">
             <tr>
                 <th>Obat</th>
                 <th>Jumlah</th>
@@ -62,16 +62,19 @@ $data = mysqli_query($koneksi, $sql);
             </tr>
         </table>
         <button type="button" id="tambah-item">+ Tambah Item</button>
-        <label>Total</label>
-        <input type="number" name="total" readonly>
-        <br><br>
-        <label>Uang Bayar</label>
-        <input type="number" name="bayar" min="0" required>
-        <br><br>
-        <label>Kembalian</label>
-        <input type="number" name="kembalian" readonly>
-        <br><br>
-        <button type="submit">Simpan Transaksi</button> 
+        <div class="pembayaran">
+            <label>Total</label>
+                <input type="number" name="total" readonly>
+            <br><br>
+            <label>Uang Bayar</label>
+                <input type="number" name="bayar" min="0" required>
+            <br><br>
+            <label>Kembalian</label>
+                <input type="number" name="kembalian" readonly>
+            <br><br>
+            <button type="submit">Simpan Transaksi</button> 
+        </div>
+    </form>
 </main>
 
 <!-- Footer -->
