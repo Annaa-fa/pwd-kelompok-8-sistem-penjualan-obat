@@ -28,7 +28,7 @@ require_once 'koneksi.php';
         </div>
 
         <div class="menu">
-            <a href="obat.php" class="menu-item">Data Obat</a>
+            <a href="data_obat.php" class="menu-item">Data Obat</a>
             <a href="transaksi.php" class="menu-item">Transaksi Penjualan</a>
             <a href="riwayat.php" class="menu-item">Riwayat Transaksi Penjualan</a>
         </div>

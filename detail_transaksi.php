@@ -68,11 +68,11 @@ if ($id !== '') {
     </nav>
 </header>
 
-<main>
+<main class="konten riwayat">
     <h2>Detail Transaksi</h2>
 
     <?php if ($sukses && $transaksi): ?>
-        <p style="padding:10px; background:#d4edda; border:1px solid #28a745;">
+        <p class="banner-sukses">
             Transaksi berhasil disimpan.
         </p>
     <?php endif; ?>
@@ -80,7 +80,8 @@ if ($id !== '') {
     <?php if (!$transaksi): ?>
         <p>Transaksi tidak ditemukan.</p>
     <?php else: ?>
-        <table cellpadding="4">
+        <section class="kartu-transaksi">
+        <table class="info-transaksi">
             <tr>
                 <td>ID Transaksi</td>
                 <td>: <?= htmlspecialchars($transaksi['id_transaksi']) ?></td>
@@ -104,7 +105,7 @@ if ($id !== '') {
         </table>
         <br>
 
-        <table border="1" cellpadding="6" cellspacing="0" width="100%">
+        <table class="tabel-riwayat">
             <thead>
                 <tr>
                     <th>No</th>
@@ -140,13 +141,15 @@ if ($id !== '') {
                 </tr>
             </tfoot>
         </table>
+        </section>
     <?php endif; ?>
-
-    <?php if ($transaksi): ?>
-        <p><button type="button" onclick="window.print()">Cetak Struk</button></p>
-    <?php endif; ?>
-
-    <p><a href="riwayat.php">&laquo; Kembali ke Riwayat Transaksi</a></p>
+    
+    <div class="aksi-detail">
+        <a href="riwayat.php" class="tautan-kembali">&laquo; Kembali ke Riwayat Transaksi</a>
+        <?php if ($transaksi): ?>
+            <button type="button" class="btn-cetak" onclick="window.print()">Cetak Struk</button>
+            <?php endif; ?>
+    </div>
 </main>
 
 <!-- Footer -->
