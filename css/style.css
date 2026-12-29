@@ -86,3 +86,108 @@ button {
     margin-top: 16px; 
     padding: 8px 20px; 
 }
+
+
+/* Bagian transaksi */
+.form_transaksi {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.tabel-transaksi {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 12px;
+}
+
+.tabel-transaksi th {
+    background: #e6f2f0;
+    text-align: left;
+}
+
+.tabel-transaksi th,
+.tabel-transaksi td {
+    border: 1px solid #dddddd;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Lebar kolom */
+.tabel-transaksi {
+    table-layout: fixed;;
+}
+
+.kolom-obat {
+    width: 45%;
+}
+
+.kolom-jumlah {
+    width: 15%;
+}
+
+.kolom-subtotal {
+    width: 25%;
+}
+
+.kolom-aksi {
+    width: 15%;
+}
+
+/* Pilihan obat */
+.tabel-transaksi select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+/* Jumlah obat */
+.tabel-transaksi .jumlah {
+    width: 80px;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+/* Pembayaran */
+.pembayaran {
+    margin-top: 20px;
+}
+
+.pembayaran input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+.pembayaran h3 {
+    font-size: 22px;
+}
+
+.pembayaran label,
+.pembayaran p {
+    font-size: 18px;
+}
+
+/* Tombol hapus */
+.hapus-item {
+    background: #bd2020;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin: auto;
+    display: block;
+}
+
+/* Jarak tombol */
+#tambah-item {
+    margin-top: 5px;
+}
+
+.pembayaran button {
+    margin-top: 15px;
+}
