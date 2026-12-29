@@ -32,6 +32,7 @@ $data = mysqli_query($koneksi, $sql);
                 <th>Obat</th>
                 <th>Jumlah</th>
                 <th>Subtotal</th>
+                <th>Aksi</th>
             </tr>
             <tr>
                 <td>
