@@ -220,3 +220,61 @@ button {
     color: #0f766e;
     text-align: right;
 }
+
+/*============= detail_transaksi.php =============== */
+.info-transaksi {
+    border-collapse: collapse;
+    font-size: 12px;
+    margin-bottom: 16px;
+}
+
+.info-transaksi td {
+    padding: 4px 16px 4px 0;
+    color: #374151;
+}
+
+.info-transaksi td:first-child {
+    font-weight: bold;
+    color: #0f766e;
+    white-space: nowrap;
+}
+
+.banner-sukses {
+    padding: 10px 14px;
+    margin-bottom: 16px;
+    background: #d1fae5;
+    border: 1px solid #34d399;
+    border-radius: 6px;
+    color: #065f46;
+    font-size: 12px;
+}
+
+.aksi-detail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.tautan-kembali {
+    color: #0f766e;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.tautan-kembali:hover {
+    text-decoration: underline;
+}
+
+.btn-cetak {
+    margin-top: 0;
+    background: #0f766e;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-cetak:hover {
+    background: #115e59;
+}
