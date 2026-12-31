@@ -170,12 +170,10 @@ main {
     padding: 8px;
 }
 
-/* Menengahkan posisi tombol di kolom aksi */
 #tabel-data td.aksi {
     text-align: left;
 }
 
-/* Membuat tag <form> sejajar menyamping */
 #tabel-data td.aksi form {
     display: inline-block;
     margin: 5px;
