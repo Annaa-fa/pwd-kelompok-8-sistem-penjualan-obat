@@ -3,7 +3,7 @@ require_once "koneksi.php";
 
 $status = isset($_GET["status"]) ? $_GET["status"] : "";
 
-$sql = "SELECT id_obat, nama_obat, harga, stok FROM obat ORDER BY id_obat DESC"; 
+$sql = "SELECT id_obat, nama_obat, harga, stok FROM obat ORDER BY (id_obat) ASC"; 
 $hasil = mysqli_query($koneksi, $sql);
 
 $pesan_db = "";
@@ -33,7 +33,7 @@ if ($hasil) {
     </header>
 
     <h3 class="data">Data Obat Apotek Sehat</h3>
-    <table>
+    <table id="tabel-data">
         <tr>
             <th>No</th><th>ID Obat</th><th>Nama Obat</th><th>Harga</th><th>Stok</th><th>Aksi</th>
         </tr>
@@ -45,7 +45,7 @@ if ($hasil) {
                 <td><?php echo htmlspecialchars($baris["harga"]); ?></td>
                 <td><?php echo htmlspecialchars($baris["stok"]); ?></td>
                 <td class="aksi">
-                    <form action="edit_obat.php" method="POST";">
+                    <form action="edit_obat.php" method="POST";>
                         <input type="hidden" name="id" value="<?=$baris['id_obat']; ?>">
                         <button type="submit">Edit</button>
                     </form>
@@ -59,9 +59,11 @@ if ($hasil) {
     </table>
     <?php mysqli_free_result($hasil); ?>
     <br>
+    <div id="tambah-obat">
     <form action="form_obat.php" method="GET" style="display:inline;">
         <button type="submit">Tambah Obat</button>
     </form><br><br>
+    </div>
 
     <footer class="footer">
         <p>&copy; 2026 Apotek Sehat - Sistem Penjualan Obat</p>
