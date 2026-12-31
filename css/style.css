@@ -48,6 +48,7 @@ header {
     text-align: center; 
     font-size: 12px; 
 } 
+
 /*============= index.php =============== */ 
 main { 
     flex: 1; 
@@ -106,31 +107,48 @@ main {
 }
 
 /*============= form_obat.php =============== */ 
-.form_obat { 
-    color: #0f766e; 
-} 
-
-label { 
-    display: block; 
-    margin-top: 12px; 
-    font-weight: bold; 
-} 
-
-label.pilihan { 
-    display: inline; 
-    font-weight: normal; 
-    margin-right: 16px; 
-} 
-
-input[type="text"], select, textarea { 
-    width: 320px; 
-    padding: 6px; 
-} 
-
-button { 
-    margin-top: 16px; 
-    padding: 8px 20px; 
+.form_obat {
+    color: #0f766e;
+    margin: 10px 10px;
 }
+
+.kotak-form {
+    margin: 10px 10px;
+}
+
+.kotak-form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #0f766e;
+}
+
+.kotak-form input[type="text"],
+.kotak-form input[type="number"],
+.kotak-form select,
+.kotak-form textarea {
+    width: 320px;
+    padding: 8px;
+    border: 1px solid #0f766e;
+    border-radius: 4px;
+    margin-top: 4px;
+}
+
+.kotak-form button {
+    margin-top: 16px;
+    padding: 8px 20px;
+    background-color: #0f766e;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.kotak-form button:hover {
+    background-color: #115e59;
+}
+
 
 /*============= data_obat.php =============== */
 .data {
@@ -180,6 +198,53 @@ button {
 
 #tambah-obat {
     margin: 10px 10px;
+}
+
+/*============= proses_obat.php =============== */
+.hasil {
+    width: 450px;
+    margin: 30px 10px;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #0f766e;
+    background-color: #f0fdfa;
+    color: #0f766e;
+    line-height: 1.6;
+}
+
+.hasil.sukses {
+    border-color: #0f766e;
+    background-color: #f0fdfa;
+}
+
+.hasil.sukses h1 {
+    font-size: 16px;
+    margin-top: 0;
+    color: #0f766e;
+}
+
+.hasil.gagal {
+    border-color: #dc2626;
+    background-color: #fef2f2;
+    color: #991b1b;
+}
+
+.hasil.gagal h3 {
+    margin-top: 0;
+    color: #dc2626;
+}
+
+.btn-kembali {
+    display: inline-block;
+    margin-top: 15px;
+    margin-right: 8px;
+    padding: 8px 16px;
+    background-color: #0f766e;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 14px;
 }
 
 /*============= riwayat.php =============== */
