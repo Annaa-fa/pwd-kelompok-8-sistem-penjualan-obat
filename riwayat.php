@@ -47,6 +47,12 @@ function rupiah($angka) {
 <main class="konten riwayat">
     <h2>Riwayat Transaksi</h2>
 
+    <div class="kotak-cari">
+        <input type="text" id="cariRiwayat" class="cari-riwayat" placeholder="Cari ID, tanggal, petugas, atau nama obat...">
+        <button type="button" id="tombolCari">Cari</button>
+    </div>
+    <p id="kosongRiwayat" hidden>Transaksi tidak ditemukan.</p><br><br>
+
     <?php if (mysqli_num_rows($hasilTransaksi) === 0): ?>
         <p>Belum ada transaksi.</p>
     <?php else: ?>
@@ -102,6 +108,8 @@ function rupiah($angka) {
 <footer class="footer">
     <p>&copy; 2026 Apotek Sehat - Sistem Penjualan Obat</p>
 </footer>
+
+<script src="js/script.js"></script>
 
 </body>
 </html>

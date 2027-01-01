@@ -332,6 +332,22 @@ main {
     text-align: right;
 }
 
+.kotak-cari {
+    display: flex;
+    gap: 8px;
+    max-width: 480px;
+    margin-bottom: 16px;
+}
+
+.kotak-cari .cari-riwayat {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.kotak-cari button {
+    margin-top: 0;
+}
+
 /*============= detail_transaksi.php =============== */
 .info-transaksi {
     border-collapse: collapse;

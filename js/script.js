@@ -13,3 +13,40 @@ if (jam >= 5 && jam < 11) {
 }
 
 document.getElementById("sapaan").textContent = sapaan;
+
+//============== riwayat.php ===============
+const cariRiwayat = document.getElementById("cariRiwayat");
+
+function saringRiwayat() {
+    const kata = cariRiwayat.value.toLowerCase();
+    const semuaKartu = document.querySelectorAll(".kartu-transaksi");
+    let adaHasil = false;
+
+    semuaKartu.forEach(function (kartu) {
+        const cocok = kartu.textContent.toLowerCase().includes(kata);
+        kartu.style.display = cocok ? "" : "none";
+        if (cocok) {
+            adaHasil = true;
+        }
+    });
+
+    document.getElementById("kosongRiwayat").hidden = adaHasil;
+}
+
+if (cariRiwayat) {
+    cariRiwayat.addEventListener("input", saringRiwayat);
+    document.getElementById("tombolCari").addEventListener("click", saringRiwayat);
+}
+
+//============== detail_transaksi.php ===============
+const bannerSukses = document.querySelector(".banner-sukses");
+
+if (bannerSukses) {
+    setTimeout(function () {
+        bannerSukses.style.display = "none";
+    }, 4000);
+
+    const alamat = new URL(window.location);
+    alamat.searchParams.delete("status");
+    window.history.replaceState({}, "", alamat);
+}

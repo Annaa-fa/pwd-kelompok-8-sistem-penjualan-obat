@@ -157,5 +157,7 @@ if ($id !== '') {
     <p>&copy; 2026 Apotek Sehat - Sistem Penjualan Obat</p>
 </footer>
 
+<script src="js/script.js"></script>
+
 </body>
 </html>
