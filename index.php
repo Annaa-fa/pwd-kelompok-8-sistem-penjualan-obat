@@ -1,6 +1,7 @@
 
 <?php
 require_once 'koneksi.php';
+require_once 'auth.php';
 ?>
 <!DOCTYPE html>
 <html lang="id">
