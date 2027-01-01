@@ -68,7 +68,7 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST") {
 
         if (mysqli_stmt_execute($stmt)) {
             echo '<div class="hasil sukses">';
-            echo "<h1>Data Obat Berhasil Disimpan</h1>";
+            echo "<h3>Data Obat Berhasil Disimpan</h3>";
             echo "<strong>ID Obat :</strong> " . htmlspecialchars($id_obat) . "<br>";
             echo "<strong>Nama Obat :</strong> " . htmlspecialchars($nama_obat) . "<br>";
             echo "<strong>Harga :</strong> Rp " . htmlspecialchars($harga) . "<br>";

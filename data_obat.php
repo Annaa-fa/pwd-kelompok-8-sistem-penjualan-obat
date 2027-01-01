@@ -59,11 +59,10 @@ if ($hasil) {
     </table>
     <?php mysqli_free_result($hasil); ?>
     <br>
-    <div id="tambah-obat">
     <form action="form_obat.php" method="GET" style="display:inline;">
-        <button type="submit">Tambah Obat</button>
-    </form><br><br>
-    </div>
+        <button type="submit" id="tambah-obat">Tambah Obat</button>
+    </form>
+    <br><br>
 
     <footer class="footer">
         <p>&copy; 2026 Apotek Sehat - Sistem Penjualan Obat</p>

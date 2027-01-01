@@ -32,8 +32,6 @@ $baris = mysqli_fetch_assoc($result);
 
     <h1 class="form_obat">Edit Data Obat</h1>
     <div class="kotak-form">
-        <a href="data_obat.php">Lihat Daftar Obat</a>
-    
         <form method="POST" action="proses_update.php">
             <label for="id_obat">ID Obat :</label>
             <input type="text" name="id_obat" value="<?= htmlspecialchars($baris['id_obat']); ?>" required>
@@ -49,6 +47,7 @@ $baris = mysqli_fetch_assoc($result);
 
             <br>
             <button type="submit">Simpan</button>
+            <a href="data_obat.php" class="btn-kembali">Kembali</a>
         </form>
     </div>
 
