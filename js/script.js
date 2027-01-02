@@ -104,6 +104,11 @@ function hitungTransaksi() {
     }
 }
 
+// Menghitung saat obat, jumlah, atau pembayaran berubah
+daftarObat.addEventListener("change", hitungTransaksi);
+daftarObat.addEventListener("input", hitungTransaksi);
+inputBayar.addEventListener("input", hitungTransaksi);
+
 // Menambah baris obat
 tombolTambah.addEventListener("click", function() {
     const baris = document.querySelector(".item-transaksi").cloneNode(true);
