@@ -22,9 +22,21 @@ Aplikasi ini dikembangkan menggunakan PHP, MySQL, HTML, CSS, dan JavaScript.
 - Logout
 
 4. Pembagian Tugas
-- Faathimah Annaafi'ah
-- Gendhis Yuwita Sari
-- Yulia Arzaki Ahmad 
+- Faathimah Annaafi'ah: 1. Membuat repository GitHub dan mengatur branch anggota kelompok.
+                        2. Membuat koneksi.php.
+                        3. Membuat login.php dan logout.php.
+                        4. Membuat index.php.
+                        5. Membuat obat.php.
+                        6. Membuat tambah_obat.php.
+                        7. Membuat edit_obat.php.
+                        8. Membuat hapus_obat.php.
+
+- Gendhis Yuwita Sari:  1.  Membuat transaksi.php.
+                        2. Membuat proses_transaksi.php.
+
+- Yulia Arzaki Ahmad:   1. Membuat riwayat.php.
+                        2. Membuat detail_transaksi.php.
+
 
 5. Cara Instalasi
 Berikut langkah-langkah untuk menjalankan aplikasi:
