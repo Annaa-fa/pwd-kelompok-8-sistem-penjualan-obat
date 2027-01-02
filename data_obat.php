@@ -33,6 +33,7 @@ if ($hasil) {
         </nav>
     </header>
 
+    <main>
     <h3 class="data">Data Obat Apotek Sehat</h3>
     <table id="tabel-data">
         <tr>
@@ -64,7 +65,8 @@ if ($hasil) {
         <button type="submit" id="tambah-obat">Tambah Obat</button>
     </form>
     <br><br>
-
+    </main>
+    
     <footer class="footer">
         <p>&copy; 2026 Apotek Sehat - Sistem Penjualan Obat</p>
     </footer>
