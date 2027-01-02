@@ -263,7 +263,6 @@ main {
     border: 1px solid #0f766e;
     background-color: #f0fdfa;
     color: #0f766e;
-    shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 .hasil.sukses {
