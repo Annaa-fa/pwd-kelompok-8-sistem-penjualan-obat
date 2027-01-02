@@ -72,6 +72,7 @@ $data = mysqli_query($koneksi, $sql);
         <button type="button" id="tambah-item">+ Tambah Item</button>
         <div class="pembayaran">
             <h3>Total: <span id="total-transaksi">Rp 0</span></h3>
+            <br>
             <label>Uang Bayar</label>
                 <input type="number" name="bayar" id="bayar" min="0" required>
             <p>Kembalian: <span id="kembalian">Rp 0</span></p>
