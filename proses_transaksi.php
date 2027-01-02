@@ -77,7 +77,7 @@ $stmt->bind_param("sisiii", $id_transaksi, $id_users, $tanggal, $total, $bayar, 
 $stmt->execute();
 
 // simpan detail transaksi & kurngi stok obat
-for ($i = 0; $i < count($id_keranjang); $i++) {
+foreach ($keranjang as $id => $qty) {
     $id = $id_keranjang[$i];
     $qty = $keranjang[$id];
 
@@ -115,4 +115,4 @@ for ($i = 0; $i < count($id_keranjang); $i++) {
 $koneksi->commit();
 
 set_pesan('Transaksi berhasil disimpan.');
-redirect('detail_transaksi.php?id=' . $id_transaksi);
+redirect('riwayat.php');
