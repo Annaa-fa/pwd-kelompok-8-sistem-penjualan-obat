@@ -76,19 +76,6 @@ CREATE TABLE IF NOT EXISTS `users` (
 INSERT INTO `users` (`id_users`, `username`, `password`, `nama_lengkap`, `created_at`) VALUES
 	(1, 'admin', 'admin123', 'admin', '2026-12-16 10:09:39');
 
--- Trigger untuk mengurangi stok obat secara otomatis saat transaksi disimpan
-DROP TRIGGER IF EXISTS `kurangi_stok_obat`;
-DELIMITER //
-CREATE TRIGGER `kurangi_stok_obat`
-AFTER INSERT ON `detail_transaksi`
-FOR EACH ROW
-BEGIN
-  UPDATE `obat`
-  SET `stok` = `stok` - NEW.`jumlah`
-  WHERE `id_obat` = NEW.`id_obat`;
-END//
-DELIMITER ;
-
 /*!40103 SET TIME_ZONE=IFNULL(@OLD_TIME_ZONE, 'system') */;
 /*!40101 SET SQL_MODE=IFNULL(@OLD_SQL_MODE, '') */;
 /*!40014 SET FOREIGN_KEY_CHECKS=IFNULL(@OLD_FOREIGN_KEY_CHECKS, 1) */;
