@@ -62,7 +62,7 @@ if ($bayar < $total || $total == 0) {
     redirect('transaksi.php');
 }
 $kembalian = $bayar - $total;
-$tanggal = date ('Y-m-d');
+$tanggal = date ('d-m-Y');
 $id_users = $_SESSION['user_id'];
 
 $id_transaksi = date('dmY') . rand(1000, 9999);
