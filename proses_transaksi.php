@@ -1,4 +1,5 @@
 <?php
+session_start();
 require_once "koneksi.php";
 if ($_SERVER['REQUEST_METHOD'] != 'POST') {
     header('Location: transaksi.php');
@@ -77,9 +78,7 @@ $stmt->bind_param("sisiii", $id_transaksi, $id_users, $tanggal, $total, $bayar, 
 $stmt->execute();
 
 // simpan detail transaksi & kurngi stok obat
-for ($i = 0; $i < count($id_keranjang); $i++) {
-    $id = $id_keranjang[$i];
-    $qty = $keranjang[$id];
+foreach ($keranjang as $id => $qty) {
 
         // Ambil harga obat
     $sql = "SELECT harga FROM obat WHERE id_obat = ?";
@@ -115,4 +114,4 @@ for ($i = 0; $i < count($id_keranjang); $i++) {
 $koneksi->commit();
 
 set_pesan('Transaksi berhasil disimpan.');
-redirect('riwayat.php');
+redirect('Location: riwayat.php');
