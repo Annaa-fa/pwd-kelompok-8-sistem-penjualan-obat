@@ -6,7 +6,7 @@ if ($_SERVER['REQUEST_METHOD'] != 'POST') {
     exit;
 }
 
-if (!isset($_SESSION['id_users'])) {
+if (!isset($_SESSION['user_id'])) {
     header('Location: login.php');
     exit;
 }
@@ -63,7 +63,7 @@ if ($bayar < $total || $total == 0) {
 }
 $kembalian = $bayar - $total;
 $tanggal = date ('Y-m-d');
-$id_users = $_SESSION['id_users'];
+$id_users = $_SESSION['user_id'];
 
 $id_transaksi = date('dmY') . rand(1000, 9999);
 
@@ -113,5 +113,6 @@ foreach ($keranjang as $id => $qty) {
 
 $koneksi->commit();
 
-set_pesan('Transaksi berhasil disimpan.');
-redirect('Location: riwayat.php');
+$_SESSION['pesan'] = 'Transaksi berhasil disimpan.';
+header('Location: riwayat.php');
+exit;
