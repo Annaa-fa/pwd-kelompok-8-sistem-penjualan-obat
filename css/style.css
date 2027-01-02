@@ -8,6 +8,7 @@ body {
     flex-direction: column; 
     font-family: Arial, sans-serif; 
     background: #f2f5f4; 
+    min-height: 100vh;
 } 
 
 /* Header */ 
