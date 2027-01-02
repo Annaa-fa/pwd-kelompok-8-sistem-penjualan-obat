@@ -26,7 +26,7 @@ $data = mysqli_query($koneksi, $sql);
 
 <main>
     <h1>Transaksi Penjualan Apotek</h1>
-    <form action='proses_transaksi.php' method='post' class="form_transaksi">
+    <form action="proses_transaksi.php" method="post" class="form_transaksi">
         <table class="tabel-transaksi" id="daftar-obat">
             <thead>
             <tr>
