@@ -115,4 +115,4 @@ for ($i = 0; $i < count($id_keranjang); $i++) {
 $koneksi->commit();
 
 set_pesan('Transaksi berhasil disimpan.');
-redirect('riwayat.php');
+redirect('detail_transaksi.php?id=' . $id_transaksi);
